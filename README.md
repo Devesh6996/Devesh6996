@@ -4,7 +4,7 @@
 
 <!-- WAVING HEADER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0221,40:3a0ca3,100:7b2fff&height=260&section=header&text=Devesh%20Lingutla&fontSize=58&fontColor=e0aaff&fontAlignY=38&fontAlign=50&desc=DataScience%20Researcher%20%7C%20Deep%20Learning%20%7C%20IEEE%20Author&descAlignY=60&descSize=18&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0221,40:3a0ca3,100:7b2fff&height=260&section=header&text=Devesh%20Lingutla&fontSize=58&fontColor=e0aaff&fontAlignY=38&fontAlign=50&desc=Data%20Science%20%7C%20Deep%20Learning%20%7C%20IEEE%20Author&descAlignY=60&descSize=18&animation=fadeIn" />
 </p>
 
 <!-- TYPING SVG -->
